@@ -1,0 +1,12 @@
+materials/*
+!materials/README.md
+transcripts/*
+!transcripts/README.md
+.DS_Store
+.env
+__pycache__/
+.venv/
+
+!materials/02.txt
+.env.*
+.streamlit/

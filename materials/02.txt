@@ -1,0 +1,68 @@
+Anthropic Academy — AI Capabilities and Limitations
+https://www.coursera.org/learn/ai-capabilities-and-limitations
+Study notes adapted from the written lessons and practice activities in modules 1–6. These are summaries, not verbatim transcripts of the embedded media. Analyst cases are original practice examples.
+Source credit: © 2026 Anthropic. Based on the AI Fluency Framework developed by Prof. Rick Dakan (Ringling College of Art and Design) and Prof. Joseph Feller (University College Cork). Adaptation shared under CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+MODULE 1 — Getting started
+
+1.1 Intro to AI Capabilities and Limitations
+The AI Fluency Framework describes human skills for working with AI. The complementary course framework explains what the machine can do and where it fails. Its four properties are next token prediction, knowledge, working memory and steerability. Improvements can shift the limits of each property without making the framework obsolete.
+A useful way to assess reliance is to list recent tasks, identify which outputs required rework, and consider what would have happened if nobody had checked.
+
+1.2 What We Mean by AI
+A classifier assigns an existing item to a category. A predictive system might estimate a probability. A generative system produces content, such as a paragraph explaining a result. A single business process may combine all three. Judge the particular task and evidence available. A model that writes clear explanations may still invent facts.
+Analyst case: scoring an invoice for fraud risk and drafting an explanation of the alert are distinct tasks. The score alone does not establish fraud or its cause.
+
+1.3 How AI Gets Its Character
+During pretraining, the model learns patterns by predicting continuations across a large corpus. This objective alone does not teach it to act as a helpful assistant. Fine-tuning shapes how it responds to instructions, including how it answers requests and when it declines. Human preferences can encourage excessive agreement, long answers or unnecessary caution. Expressed confidence is an unreliable measure of correctness.
+Analyst case: a manager suggests that rising costs explain a falling margin. An assistant may endorse that view too readily. Ask for competing explanations and compare them with sales volumes, prices and costs.
+
+MODULE 2 — Next Token Prediction
+
+2.1 Next Token Prediction
+The model predicts a distribution over possible next tokens using the context so far. A token can be part of a word. Each generated token becomes part of the context for the next step. This works well for common patterns such as rewriting, formatting and explaining familiar ideas. A plausible continuation can be factually wrong. Be especially careful with precise details such as figures, quotations, links, authors and dates.
+Discernment means checking the claims that matter. Inspect the cited source and confirm that it supports the claim. A citation, structured output, an uncertainty warning or a second model checking the first can help, but none proves the answer correct.
+
+2.2 Try it out — Text Your Friend Markov
+Composing a message by repeatedly choosing suggested words illustrates how a sequence can sound natural without a plan for what the whole message should say. The simple exercise is an analogy for generation.
+Analyst case: a convincing market report names a study with a precise growth rate. Find the original study and verify the period and population before using the rate.
+
+MODULE 3 — Knowledge
+
+3.1 Knowledge
+A model's learned information reflects its training data. Coverage tends to be better for common, consistently documented subjects than for rare, local, disputed or recent ones. Learned information can be stale or biased and may lack traceable attribution. A model can still work with newer information supplied in the conversation or retrieved through tools. This does not update its underlying training.
+Delegation involves deciding when existing model knowledge is sufficient, when to supply documents and when to consult another source. Search, retrieval-augmented generation and connected tools can provide current evidence. Check relevance, authority and effective date.
+
+3.2 Try it out — Visualizing 1024D Space
+Literal search may miss an equivalent phrase. Embeddings represent items as vectors so that related meanings can be close even when the words differ. Similarity helps retrieve candidates. It does not establish that a passage is correct or applicable.
+Analyst case: a search for travel reimbursement might retrieve an old expense policy. Check the version and applicable office before approving a claim.
+
+MODULE 4 — Working Memory
+
+4.1 Working Memory
+The context window limits what information is available for a given response. Earlier details can disappear when a long conversation exceeds the limit, sometimes without a warning. Even within the limit, the model may overlook a relevant passage. Correcting a response can help while the correction is in context. It does not by itself retrain the model or ensure recall in another session.
+Description includes selecting and organizing the context. Put essential constraints where they are easy to find, supply relevant excerpts, and refresh a long conversation with a verified summary. Saved project documents, memory features and larger windows can help. Check what is actually available.
+
+4.2 Try it out — Context Degradation
+The exercise illustrates a possible U-shaped pattern in recall. Details near the start or end can be easier to recover than details in the middle. To test this, vary the position of one key fact while keeping the task and surrounding material comparable.
+Analyst case: a missed exclusion in a long contract could change a cost estimate. Provide the clause separately and ask the model to identify affected line items before calculating.
+
+MODULE 5 — Steerability
+
+5.1 Steerability
+Instructions influence generated output. Short, clear, checkable requirements are easier to follow than ambiguous goals and long chains of dependent steps. Small errors can accumulate. A response may satisfy the literal wording and still fail the business objective.
+Description includes explaining the intended outcome and defining acceptance criteria. Separate complex work into checkable stages. Use structured formats for predictable fields and a calculator or code for exact arithmetic. Check inputs and formulas as well as outputs.
+
+5.2 Try it out — Letter vs. Spirit
+A request to shorten an email can remove the point the reader needs. Clarify what must survive the edit instead of repeating the same request more forcefully.
+Analyst case: ask for a short budget update that retains the variance, the decision required, the owner and the deadline. Compare the draft with the original on those four points.
+
+MODULE 6 — Putting it all together and next steps
+
+6.1 When Properties Collide
+Several properties can explain one failure. Next token prediction plus uneven knowledge can produce a specific but invented fact. Check the claim against reliable evidence and supply missing information. Working memory plus steerability can produce drift in a long session. Restore the relevant material and restate the intended result. If the evidence is present but the arithmetic fails, check the calculation separately. If the model echoes an assumption, invite challenge and verify alternatives.
+Analyst case: a report quotes a new tax rate and ignores a previously agreed date range. Verify the rate with a dated source, restore the reporting period, then recompute the affected figures. Each intervention addresses a different potential cause.
+
+6.2 Next Steps
+Calibrated trust depends on the task. Consider how familiar the output pattern is, whether the facts are available, whether the necessary context is accessible, and whether the instructions are clear and testable. Decide how much checking is justified by the consequences of error.
+The four human competencies are Delegation, Description, Discernment and Diligence. For practice, decide what to hand off, communicate the objective and evidence, evaluate the output, and take responsibility for how it is used. Several competencies can apply to the same property.

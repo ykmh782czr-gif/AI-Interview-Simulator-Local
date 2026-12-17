@@ -1,0 +1,1 @@
+The repository includes 02.txt, study notes adapted from Anthropic Academy. Add the Karpathy transcript as 01.txt and IBM transcripts as 03.txt through 26.txt using the index in SOURCES.md. Keep the video text local.
